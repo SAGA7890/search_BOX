@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Search Box Example</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: linear-gradient(135deg, #4facfe, #00f2fe);
+      margin: 0;
+    }
+    .search-container {
+      background: #fff;
+      padding: 20px 25px;
+      border-radius: 12px;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .search-container input[type="text"] {
+      padding: 12px;
+      width: 250px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 16px;
+      outline: none;
+    }
+    .search-container button {
+      padding: 12px 20px;
+      border: none;
+      background: #4facfe;
+      color: white;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    .search-container button:hover {
+      background: #3a7bd5;
+    }
+  </style>
+</head>
+<body>
+  <div class="search-container">
+    <!-- Replace the action email with YOUR email via formsubmit -->
+    <form action="https://formsubmit.co/saravanaganesh673@gmail.com" method="POST">
+      <!-- Search Box -->
+      <input type="text" name="searchQuery" placeholder="Enter your search term" required>
+      
+      <!-- Hidden fields to control FormSubmit -->
+      <input type="hidden" name="_captcha" value="false"> <!-- disables captcha -->
+      <input type="hidden" name="_subject" value="New Search Query from GitHub Page">
+      
+      <!-- Button -->
+      <button type="submit">Search</button>
+    </form>
+  </div>
+</body>
+</html>
